@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Terminal, AlertTriangle, Download, Package, Settings } from "lucide-react";
+import { Link } from "wouter";
+import { Terminal, AlertTriangle, Download, Package, Settings, Wrench, ArrowRight } from "lucide-react";
 import { Layout } from "@/components/layout";
 import { CodeBlock } from "@/components/code-block";
 
@@ -169,6 +170,25 @@ export default function TermuxPage() {
               <li>4. "With great power comes great responsibility."</li>
             </ul>
           </motion.section>
+
+          {/* Termux Tool Lerning CTA */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            className="flex justify-center pt-4"
+          >
+            <Link href="/termux-tools">
+              <a className="group inline-flex items-center gap-3 px-8 py-4 rounded-lg bg-primary text-black font-bold font-mono border border-primary hover:bg-primary/90 transition-all shadow-[0_0_30px_-5px_hsl(var(--primary))]">
+                <Wrench size={18} />
+                Termux Tool Lerning
+                <ArrowRight
+                  size={18}
+                  className="group-hover:translate-x-1 transition-transform"
+                />
+              </a>
+            </Link>
+          </motion.div>
 
         </div>
       </div>

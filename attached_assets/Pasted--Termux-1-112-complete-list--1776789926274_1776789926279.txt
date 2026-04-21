@@ -1,0 +1,131 @@
+ठीक है 👍 अब मैं तुम्हें Termux में क्या-क्या कर सकते हो — पूरी 1 से 112 complete list एक ही जगह दे रहा हूँ (clean + organized) 👇
+🚀 Termux Full Power List (1 → 112)
+🔰 Basic Level (1–10)
+Linux commands सीखना
+File management (copy, move, delete)
+Terminal use करना
+Programming (Python, PHP, JS)
+Simple scripts बनाना
+Text editing (nano/vim)
+Package install करना
+Basic automation
+Terminal games
+CLI practice
+💻 Development Level (11–20)
+Website बनाना (HTML/CSS/JS)
+PHP server run करना
+Localhost hosting
+MySQL database use करना
+API बनाना
+GitHub projects clone करना
+Node.js apps run करना
+Backend development
+Code compile (C/C++)
+Full dev environment setup
+🛠️ Tools & Automation (21–30)
+Automation scripts
+Web scraping
+Telegram bots
+Cron jobs (auto tasks)
+Bulk processing scripts
+CLI tools बनाना
+Custom commands बनाना
+Data processing
+Logs handling
+Task scheduling
+🌐 Networking & Servers (31–40)
+SSH connection
+VPS control
+Remote server manage
+FTP/SFTP use
+Proxy server setup
+VPN setup
+Port forwarding
+Network scanning
+Local server hosting
+Tunneling via Ngrok
+🔐 Ethical Hacking Basics (41–50)
+Network scanning
+Vulnerability testing
+Password testing
+Wordlist creation
+SQL testing
+Basic penetration testing
+Info gathering
+OSINT basics
+Security tools run करना
+Ethical hacking practice
+💀 Intermediate Hacking (51–60)
+Kali NetHunter setup
+Metasploit use करना
+Exploit testing
+Web vulnerability scan
+Subdomain enumeration
+Bug bounty basics
+Login testing
+API testing
+Session testing
+Basic exploit understanding
+🧠 Advanced Skills (61–70)
+Bash scripting advanced
+Python automation
+Encryption / hashing
+Log analysis
+Reverse engineering (basic)
+APK analysis
+Secure coding
+Multi-session terminal
+Custom tool development
+AI scripts run करना
+🔥 Pro Level (71–80)
+Reverse proxy
+Phishing simulation (training only)
+Advanced recon
+Web app pentesting
+Packet crafting
+Exploit chaining
+Hash cracking
+Keylogger simulation (ethical)
+Android pentesting
+Load testing
+⚡ Expert Level (81–90)
+GitHub automation
+Full recon framework
+Automation pipeline
+Multi-user environment
+Container lab
+Security tool development
+Personal cyber lab
+OSINT advanced
+Threat tracking
+CLI mastery
+🏆 Master Level (91–100)
+Bug bounty automation (HackerOne etc.)
+Recon frameworks build
+Exploit chain testing
+Custom dashboards
+Auto report generation
+VPS + Termux combo
+Dark web monitoring (legal)
+Social engineering awareness
+Full automation workflow
+Personal cyber brand
+👑 Ultimate Level (101–112)
+Full security workflow
+AI-powered hacking scripts
+Custom Linux environment
+Zero-day research (advanced)
+Red team simulation
+Blue team defense
+Threat intelligence system
+Secure server deployment
+Automation frameworks
+Open-source contribution
+Cyber security portfolio
+Own ethical hacking platform
+💀 Final Conclusion
+👉 Termux =
+Beginner के लिए learning tool
+Developer के लिए coding machine
+Hacker के लिए lab
+Pro के लिए earning source 💰
