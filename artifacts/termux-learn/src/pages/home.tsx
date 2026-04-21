@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { Terminal, Shield, ChevronRight, Zap, Code, Lock } from "lucide-react";
+import { Terminal, Shield, ChevronRight, Zap, Code, Lock, Send } from "lucide-react";
 import { Layout } from "@/components/layout";
 
 export default function Home() {
