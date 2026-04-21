@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termux Ethical Learn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../../../style.css" />
+    <link rel="stylesheet" href="../../../style1.css" />
+</head>
+<body>
+
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="logo" aria-label="Go to Home">
+            <div class="logo-icon">TL</div>
+            <div class="logo-text">Termux<span>Learn</span></div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active"><i class="fas fa-house"></i>Home</a></li>
+            <li><a href="/termux/termux.html"><i class="fas fa-terminal"></i>Termux</a></li>
+            <li><a href="/nethunter/nethunter.html"><i class="fas fa-shield-halved"></i>Nethunter</a></li>
+            <li><a href="../../../about.html"><i class="fas fa-user-secret"></i>About</a></li>
+            <li><a href="../../../contact.html"><i class="fas fa-envelope"></i>Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <aside class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+        <ul class="mobile-menu-links" id="mobileLinks">
+            <li><a href="index.html" class="active"><i class="fas fa-house"></i>Home</a></li>
+            <li><a href="/termux/termux.html"><i class="fas fa-terminal"></i>Termux</a></li>
+            <li><a href="/nethunter/nethunter.html"><i class="fas fa-shield-halved"></i>Nethunter</a></li>
+            <li><a href="../../../about.html"><i class="fas fa-user-secret"></i>About</a></li>
+            <li><a href="../../../contact.html"><i class="fas fa-envelope"></i>Contact</a></li>
+        </ul>
+    </aside>
+
+    <main>
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-particles" id="footerParticles"></div>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <div class="footer-logo-icon">TL</div>
+                        <div class="footer-logo-text">Termux<span>Learn</span></div>
+                    </a>
+                    <p class="footer-brand-desc">Cybersecurity education in Hindi. Termux, Nethunter, ethical hacking — sab kuch free aur detailed.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.youtube.com/@TermuxNethunter" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://t.me/nethunt_official" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="https://github.com/termux" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Termux</h4>
+                    <ul>
+                        <li><a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>Termux GitHub<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                        <li><a href="https://wiki.termux.com/wiki/Main_Page" target="_blank" rel="noopener noreferrer"><i class="fas fa-book"></i>Termux Docs<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Nethunter</h4>
+                    <ul>
+                        <li><a href="https://github.com/offensive-security/kali-nethunter" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>Nethunter GitHub<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                        <li><a href="https://www.kali.org/docs/nethunter/" target="_blank" rel="noopener noreferrer"><i class="fas fa-book"></i>Nethunter Docs<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@TermuxNethunter" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i>YouTube<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                        <li><a href="https://t.me/nethunt_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i>Telegram<i class="fas fa-arrow-up-right-from-square ext-icon"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-message-area">
+                <div class="msg-btn-wrapper">
+                    <a href="https://t.me/nethunt_official" target="_blank" rel="noopener noreferrer" class="msg-btn"><i class="fas fa-paper-plane"></i>Message Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 Termux Learn. Made with <i class="fas fa-heart heart"></i> for hackers</p>
+                <div class="footer-bottom-links">
+                    <a href="../../../about.html">About</a>
+                    <a href="../../../privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../script.js"></script>
+</body>
+</html>

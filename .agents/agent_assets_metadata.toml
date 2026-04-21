@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Y5CMTvWBOQK69k6E9tY8y"
+uri = "file://artifacts/termux-learn/public/hero-home.png"
+type = "image"
+title = "Cyberpunk terminal hacker grid visual"
+
+[[generated]]
+id = "99RQu-bUwZ4bab8JhsxD1"
+uri = "file://artifacts/termux-learn/public/hero-termux.png"
+type = "image"
+title = "Termux terminal command line visual"
+
+[[generated]]
+id = "v0L2f3aLZNUkbAX6lMowv"
+uri = "file://artifacts/termux-learn/public/hero-nethunter.png"
+type = "image"
+title = "Kali Nethunter hacker visual"
