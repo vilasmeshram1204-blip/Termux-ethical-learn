@@ -1,0 +1,175 @@
+🧠 1. Terminal क्या है?
+Terminal = text-based system control
+👉 GUI नहीं, direct command
+Use होता है:
+Linux
+Termux
+Kali Linux
+📂 2. Basic Commands
+Bash
+pwd        → current location
+ls         → files list
+ls -l      → details
+ls -a      → hidden files
+cd folder  → open folder
+cd ..      → back
+cd ~       → home
+clear      → screen clear
+exit       → terminal close
+history    → old commands
+📁 3. File / Folder Management
+Bash
+mkdir folder      → folder बनाना
+rmdir folder      → empty delete
+touch file.txt    → file बनाना
+rm file.txt       → delete
+rm -rf folder     → force delete ⚠️
+cp file new       → copy
+mv file folder    → move/rename
+📄 4. File View
+Bash
+cat file.txt
+less file.txt
+head file.txt
+tail file.txt
+tail -f log.txt
+nl file.txt
+wc file.txt
+file file.txt
+🔍 5. Search & Filter
+Bash
+find . -name file.txt
+locate file.txt
+grep "text" file.txt
+grep -r "text" .
+sort file.txt
+uniq file.txt
+cut -d ":" -f1 file.txt
+🧠 6. Advanced Text Tools
+Bash
+awk '{print $1}' file.txt
+sed 's/old/new/g' file.txt
+🔐 7. Permissions
+Bash
+ls -l
+chmod 777 file
+chmod +x file.sh
+chown user:user file
+⚙️ 8. Process Control
+Bash
+ps aux
+top
+htop
+kill PID
+kill -9 PID
+🌐 9. Networking
+Bash
+ifconfig
+ping google.com
+netstat -tuln
+ss -tuln
+curl site.com
+wget link
+📦 10. Package Management
+Bash
+apt update
+apt upgrade
+apt install git
+apt remove git
+apt list --installed
+📁 11. Compression
+Bash
+zip -r file.zip folder/
+unzip file.zip
+tar -cvf file.tar folder/
+tar -xvf file.tar
+tar -czvf file.tar.gz folder/
+🔐 12. Remote Access
+Bash
+ssh user@ip
+ssh-keygen
+🔄 13. Pipes & Redirection
+Bash
+ls > file.txt
+ls >> file.txt
+cat file | grep admin
+command > out.txt 2> err.txt
+🤖 14. Scripting (Automation)
+Bash
+nano script.sh
+Bash
+echo "Hello"
+date
+Run:
+Bash
+bash script.sh
+🔁 15. Loops & Conditions
+Bash
+for i in {1..5}; do echo $i; done
+Bash
+if [ -f file.txt ]; then echo yes; fi
+⏰ 16. Cron Jobs
+Bash
+crontab -e
+crontab -l
+🧠 17. Environment
+Bash
+echo $HOME
+echo $PATH
+export PATH=$PATH:/tools
+⚡ 18. Advanced Tricks
+Bash
+alias update="apt update && apt upgrade"
+watch -n 1 date
+jobs
+fg
+command &
+🔥 19. Powerful Combos
+Bash
+ps aux | grep python | awk '{print $2}' | xargs kill -9
+Bash
+cat log.txt | grep error | sort | uniq > result.txt
+📊 20. System Info
+Bash
+uname -a
+df -h
+du -sh *
+dmesg
+journalctl
+🔐 21. Security
+Bash
+gpg -c file.txt
+openssl enc -aes-256-cbc -in file.txt -out file.enc
+🌐 22. Server Control
+Bash
+apt install apache2
+systemctl start apache2
+systemctl enable apache2
+🧬 23. Advanced Tools
+Git
+Docker
+Nmap
+Metasploit
+⚠️ 24. Dangerous Commands
+Bash
+rm -rf /
+:(){ :|:& };:
+👉 system destroy ⚠️
+🧠 25. Real Workflow
+Bash
+apt update && apt upgrade -y
+apt install git python -y
+git clone repo
+cd repo
+pip install -r requirements.txt
+python main.py
+💯 FINAL SUMMARY
+👉 Beginner → commands
+👉 Intermediate → combine
+👉 Advanced → scripting
+👉 Pro → automation
+👉 Master → system control
+🚀 FINAL TRUTH
+✔ Terminal = Power
+✔ जितना use करोगे उतना strong बनोगे
+✔ Real सीखना = practice + projects

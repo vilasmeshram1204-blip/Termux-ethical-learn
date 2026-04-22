@@ -8,6 +8,7 @@ export type TermuxToolItem = {
 const HREF_OVERRIDES: Record<number, string> = {
   1: "/linux-commands",
   2: "/file-management",
+  3: "/terminal-use",
 };
 
 export type TermuxToolCategory = {
