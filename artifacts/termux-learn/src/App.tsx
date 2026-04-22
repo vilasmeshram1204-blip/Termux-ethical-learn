@@ -7,6 +7,7 @@ import Home from "@/pages/home";
 import Termux from "@/pages/termux";
 import TermuxTools from "@/pages/termux-tools";
 import TermuxToolDetail from "@/pages/termux-tool-detail";
+import LinuxCommands from "@/pages/linux-commands";
 import Nethunter from "@/pages/nethunter";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/termux" component={Termux} />
       <Route path="/termux-tools" component={TermuxTools} />
+      <Route path="/linux-commands" component={LinuxCommands} />
       <Route path="/termux-tools/:slug" component={TermuxToolDetail} />
       <Route path="/nethunter" component={Nethunter} />
       <Route path="/about" component={About} />

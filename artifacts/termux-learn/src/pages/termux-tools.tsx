@@ -51,7 +51,7 @@ export default function TermuxToolsPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                 {cat.items.map((item) => (
-                  <Link key={item.id} href={`/termux-tools/${item.slug}`}>
+                  <Link key={item.id} href={item.href ?? `/termux-tools/${item.slug}`}>
                     <a className="group flex items-center justify-between gap-3 p-4 rounded-lg border border-border bg-card/40 hover:bg-card hover:border-primary/60 transition-all">
                       <div className="flex items-center gap-3 min-w-0">
                         <span className="text-xs font-mono text-primary shrink-0 w-8">

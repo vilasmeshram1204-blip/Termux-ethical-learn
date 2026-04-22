@@ -2,6 +2,11 @@ export type TermuxToolItem = {
   id: number;
   title: string;
   slug: string;
+  href?: string;
+};
+
+const HREF_OVERRIDES: Record<number, string> = {
+  1: "/linux-commands",
 };
 
 export type TermuxToolCategory = {
@@ -19,11 +24,15 @@ const slugify = (s: string) =>
     .replace(/^-|-$/g, "");
 
 const make = (start: number, titles: string[]): TermuxToolItem[] =>
-  titles.map((title, i) => ({
-    id: start + i,
-    title,
-    slug: `${start + i}-${slugify(title)}`,
-  }));
+  titles.map((title, i) => {
+    const id = start + i;
+    return {
+      id,
+      title,
+      slug: `${id}-${slugify(title)}`,
+      ...(HREF_OVERRIDES[id] ? { href: HREF_OVERRIDES[id] } : {}),
+    };
+  });
 
 export const TERMUX_TOOL_CATEGORIES: TermuxToolCategory[] = [
   {

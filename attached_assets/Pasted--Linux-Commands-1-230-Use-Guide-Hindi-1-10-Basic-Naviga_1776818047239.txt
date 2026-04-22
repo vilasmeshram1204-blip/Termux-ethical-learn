@@ -1,0 +1,192 @@
+🐧 Linux Commands (1–230) Use Guide – Hindi
+🔰 1–10 (Basic Navigation)
+pwd → current location दिखाता है
+ls → files list
+ls -l → details के साथ list
+ls -a → hidden files भी दिखाता है
+cd → folder change
+cd .. → पीछे जाना
+cd ~ → home directory
+clear → screen साफ
+exit → terminal बंद
+history → पुराने commands
+📂 11–20 (File/Folder)
+mkdir → folder बनाना
+mkdir -p → nested folder बनाना
+rmdir → empty folder delete
+rm → file delete
+rm -rf → force delete (danger ⚠️)
+cp → copy
+cp -r → folder copy
+mv → move/rename
+touch → empty file बनाना
+stat → file info
+📄 21–30 (File View)
+cat → file content
+tac → उल्टा content
+less → scroll करके देखना
+more → page-wise देखना
+head → top lines
+tail → last lines
+tail -f → live log देखना
+nl → line number के साथ
+wc → word/line count
+file → file type
+🔍 31–40 (Search)
+find → file search
+locate → fast search
+grep → text search
+grep -i → ignore case
+grep -r → folder में search
+awk → text processing
+sed → text replace
+sort → sort data
+uniq → duplicate हटाना
+cut → column निकालना
+⚙️ 41–50 (System Info)
+uname → system name
+uname -a → full info
+whoami → user
+id → user id
+hostname → device name
+uptime → system time
+date → date/time
+cal → calendar
+arch → architecture
+free → RAM info
+💻 51–60 (Process)
+ps → processes
+ps aux → all processes
+top → live processes
+htop → advanced top
+kill → process बंद
+killall → नाम से बंद
+nice → priority set
+renice → priority बदलना
+bg → background
+fg → foreground
+📦 61–70 (Packages)
+👉 Kali Linux / Termux
+apt update → list update
+apt upgrade → update system
+apt install → install
+apt remove → uninstall
+apt purge → full remove
+apt autoremove → unused हटाना
+apt search → search package
+apt show → package info
+dpkg -i → install .deb
+dpkg -l → installed list
+🌐 71–80 (Network)
+ping → internet check
+ifconfig → IP info
+ip a → network info
+netstat → connections
+ss → fast netstat
+traceroute → route trace
+curl → API request
+wget → download
+ssh → remote login
+scp → file transfer
+🔐 81–90 (Permission)
+chmod → permission change
+chmod +x → executable
+chmod 777 → full access
+chown → owner change
+chgrp → group change
+umask → default permission
+getfacl → ACL view
+setfacl → ACL set
+ls -l → permission देखना
+stat → detail
+🗜️ 91–100 (Compression)
+tar → archive
+tar -xvf → extract
+tar -cvf → create
+gzip → compress
+gunzip → extract
+zip → zip file
+unzip → unzip
+rar → rar compress
+unrar → extract
+7z → 7zip
+🧠 101–110 (Disk)
+df → disk space
+du → folder size
+mount → mount disk
+umount → unmount
+lsblk → disk list
+fdisk → partition
+mkfs → format
+blkid → disk id
+df -h → readable space
+du -sh → folder size
+👤 111–120 (User)
+useradd → user बनाना
+userdel → delete user
+usermod → modify
+passwd → password set
+su → switch user
+sudo → admin access
+who → logged users
+w → activity
+groups → group info
+id → user detail
+⚡ 121–150 (Advanced + Pipes)
+alias → shortcut
+unalias → remove shortcut
+echo → print text
+env → environment
+export → variable set
+source → reload file
+watch → repeat command
+time → execution time
+xargs → input pass
+yes → repeat output
+131–150 → redirection (>, >>, |, etc.)
+📊 151–200 (Mixed Tools)
+sleep → delay
+reboot → restart
+shutdown → shutdown
+logout → logout
+reset → terminal reset
+tty → terminal name
+script → record
+bc → calculator
+expr → math
+factor → factorization
+161–170 → hacking tools (nmap, sqlmap etc.)
+171–180 → scripting (bash, loops)
+181–190 → formatting tools
+191–200 → hardware info
+📜 201–230 (Deep + Logs)
+chmod 755 → permission
+chmod 644 → permission
+chown user:file → owner
+chmod -R → recursive
+umask 022 → default
+getfacl → ACL view
+setfacl → ACL set
+lsattr → attributes
+chattr → attribute change
+stat → detail
+top → process
+htop → advanced
+iotop → disk usage
+vmstat → memory stats
+mpstat → CPU stats
+sar → performance
+free → RAM
+uptime → running time
+dstat → resource stats
+watch → repeat
+dmesg → kernel logs
+journalctl → system logs
+tail -f → live logs
+less log → read logs
+cat log → full logs
+grep log → search logs
+awk log → filter logs
+sed log → edit logs
+sort log → sort logs
+uniq log → duplicate हटाना
