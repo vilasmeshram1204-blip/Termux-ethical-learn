@@ -14,6 +14,7 @@ import TerminalUse from "@/pages/terminal-use";
 import Programming from "@/pages/programming";
 import SimpleScripts from "@/pages/simple-scripts";
 import Privacy from "@/pages/privacy";
+import TextEditing from "@/pages/text-editing";
 import Nethunter from "@/pages/nethunter";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
@@ -41,6 +42,7 @@ function Router() {
       <Route path="/programming" component={Programming} />
       <Route path="/simple-scripts" component={SimpleScripts} />
       <Route path="/privacy" component={Privacy} />
+      <Route path="/text-editing" component={TextEditing} />
       <Route path="/termux-tools/:slug" component={TermuxToolDetail} />
       <Route path="/nethunter" component={Nethunter} />
       <Route path="/about" component={About} />

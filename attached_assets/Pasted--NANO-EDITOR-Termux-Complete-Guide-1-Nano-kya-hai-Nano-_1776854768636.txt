@@ -1,0 +1,129 @@
+🟢 NANO EDITOR (Termux) – Complete Guide
+📌 1. Nano kya hai
+Nano ek simple terminal text editor hai jo beginners ke liye best hota hai. Isme mouse jaisa feel nahi hota, sab keyboard se hota hai.
+📌 2. Install
+pkg install nano
+📌 3. File open/create
+nano file.txt
+📌 4. Interface samajh
+Top → file name
+Bottom → shortcuts
+Middle → text area
+📌 5. Basic writing
+Seedha type karo, koi mode change nahi hota.
+📌 6. Save commands
+Ctrl + O → save
+Enter → confirm
+📌 7. Exit
+Ctrl + X → exit
+📌 8. Cut/Paste
+Ctrl + K → cut line
+Ctrl + U → paste line
+📌 9. Search
+Ctrl + W → search text
+📌 10. Replace
+Ctrl + \ → replace text
+📌 11. Line jump
+Ctrl + _ → line number jump
+📌 12. Undo/Redo (limited)
+Nano me direct undo strong nahi hota.
+📌 13. Useful options
+nano -l file.txt → line numbers
+nano -B file.txt → backup file
+📌 14. Exit without save
+Ctrl + X → N press
+📌 15. Advantages
+Easy
+Fast
+Beginners friendly
+📌 16. Disadvantages
+Limited features
+Advanced coding ke liye weak
+📌 17. Real use cases
+config files edit
+scripts edit
+quick notes
+📌 18. Practice commands
+nano test.txt
+nano index.php
+nano script.sh
+📌 19. Tips
+Always Ctrl+O save
+Exit se pehle check karo changes
+📌 20. Summary
+Nano = Simple + Fast + Basic editing
+🔵 VIM EDITOR (Termux) – Complete Guide
+📌 1. Vim kya hai
+Vim ek advanced text editor hai jo developers aur hackers use karte hain.
+📌 2. Install
+pkg install vim
+📌 3. File open
+vim file.txt
+📌 4. Modes (IMPORTANT)
+🔹 Normal mode (default)
+Commands ke liye
+🔹 Insert mode
+Typing ke liye
+🔹 Visual mode
+Select text ke liye
+📌 5. Insert mode
+i → insert start
+a → append
+📌 6. Save file
+:w
+📌 7. Save + exit
+:wq
+📌 8. Exit without save
+:q!
+📌 9. Navigation keys
+h → left
+l → right
+j → down
+k → up
+📌 10. Delete commands
+dd → delete line
+dw → delete word
+📌 11. Copy/Paste
+yy → copy line
+p → paste
+📌 12. Undo/Redo
+u → undo
+Ctrl + r → redo
+📌 13. Search
+/text → search
+n → next result
+📌 14. Replace
+:%s/old/new/g
+📌 15. Line numbers
+:set number
+📌 16. Jump to line
+:10 → line 10
+📌 17. File close
+:q
+📌 18. Advanced features
+macros
+plugins
+syntax highlight
+multi file editing
+📌 19. Configuration file
+~/.vimrc
+📌 20. Advantages
+Very powerful
+Fast coding
+Professional tool
+📌 21. Disadvantages
+Hard to learn
+Mode confusion
+📌 22. Real use
+programming
+server editing
+hacking tools config
+📌 23. Practice commands
+vim test.txt
+vim script.php
+vim config.conf
+📌 24. Beginner tip
+Pehle Nano seekho, fir Vim.
+📌 FINAL SUMMARY
+Nano → Simple editing
+Vim → Professional editing
