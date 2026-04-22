@@ -1,0 +1,103 @@
+ठीक है 👍 अब मैं तुम्हें 1–80 सभी Simple Scripts का पूरा एक combined overview दे रहा हूँ — ताकि तुम एक साथ revise कर सको और project बना सको 🔥
+🚀 🔰 COMPLETE SIMPLE SCRIPTS LIST (1–80)
+🟢 BASIC (1–20)
+👉 Hello world (print)
+👉 User input script
+👉 Calculator (basic)
+👉 Even/Odd checker
+👉 Random number generator
+👉 Guess game 🎮
+👉 Countdown timer ⏰
+👉 File read / write 📄
+👉 Directory list (os.listdir)
+👉 Ping script 🌐
+👉 System info (uname)
+👉 Wordlist generator
+👉 Password generator 🔐
+👉 File rename script
+👉 Port checker 🔓
+👉 URL opener
+👉 Message repeater
+👉 Random color picker
+👉 Folder creator
+👉 File viewer
+🟡 INTERMEDIATE (21–40)
+👉 Website status checker
+👉 Email slicer
+👉 Password strength checker
+👉 Log analyzer
+👉 Bulk file creator
+👉 CPU info script
+👉 Internet checker
+👉 Simple chatbot 🤖
+👉 Number operations
+👉 CLI menu tool
+👉 Login system 🔑
+👉 Notes saver
+👉 File search tool 🔍
+👉 Username generator
+👉 Disk usage checker
+👉 Folder size checker
+👉 Backup script
+👉 Multi ping
+👉 Quote generator
+👉 CLI menu system
+🟠 ADVANCED BEGINNER (41–60)
+👉 JSON read/write 📦
+👉 Custom wordlist generator
+👉 File delete tool
+👉 Directory cleaner
+👉 Time script ⏰
+👉 OTP generator
+👉 URL downloader
+👉 Text search in file
+👉 Random data generator
+👉 Auto repeater
+👉 To-do list CLI
+👉 File organizer
+👉 Wordlist saver
+👉 Alarm script ⏰
+👉 Folder backup
+👉 Username checker
+👉 Text uppercase tool
+👉 Table generator
+👉 Line counter
+👉 Menu calculator
+🔴 ADVANCED (61–80)
+👉 IP ping list checker
+👉 Notes reader
+👉 File extension finder
+👉 Random name picker
+👉 Disk space checker
+👉 Simple encryption 🔐
+👉 Decryption tool
+👉 Multi URL checker
+👉 File sort by size
+👉 Log writer
+👉 Bulk file renamer
+👉 Word counter
+👉 Nested folder creator
+👉 File copy tool
+👉 Random list generator
+👉 Timer script
+👉 Username wordlist tool
+👉 File exists checker
+👉 Reverse text
+👉 Password list checker
+💡 अब तुम क्या कर सकते हो
+👉 इन scripts को combine करके बनाओ:
+🔥 Mini Termux Toolkit
+🔥 File Manager CLI
+🔥 Password Tool
+🔥 Automation Scripts Pack
+🔥 Ethical Hacking Toolkit (basic)
+⚡ सीखने का सही रोडमैप
+Python basics
+File handling
+OS module
+Requests (API)
+Automation
+💣 PRO TIP
+👉 Copy मत करो — खुद modify करो
+👉 Combine करो = project बनेगा
+👉 Practice = skill 🔥
