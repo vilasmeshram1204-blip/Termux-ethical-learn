@@ -12,6 +12,7 @@ const HREF_OVERRIDES: Record<number, string> = {
   4: "/programming",
   5: "/simple-scripts",
   6: "/text-editing",
+  7: "/package-install",
 };
 
 export type TermuxToolCategory = {

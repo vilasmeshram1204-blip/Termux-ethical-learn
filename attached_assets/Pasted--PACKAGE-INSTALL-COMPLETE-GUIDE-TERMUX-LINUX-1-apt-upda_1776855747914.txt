@@ -1,0 +1,213 @@
+📦 PACKAGE INSTALL COMPLETE GUIDE (TERMUX / LINUX)
+🔰 1. apt update – system update
+👉 Ye command package list ko refresh karta hai (latest versions check karta hai)
+Bash
+apt update
+👉 Use:
+New package install se pehle use karo
+“Unable to locate package” error fix karta hai
+Server se latest data fetch karta hai
+👉 Real use:
+Jab bhi internet on karo aur install karna ho
+Daily ek baar run karna best practice hai
+🔰 2. apt upgrade – system upgrade
+👉 Installed packages ko update karta hai
+Bash
+apt upgrade
+👉 Use:
+Old version ko new version me convert karta hai
+Security patches install karta hai
+Bugs fix karta hai
+👉 Pro:
+Bash
+apt upgrade -y
+👉 Real use:
+Hacking tools update rakhne ke liye
+Python/Node latest version ke liye
+🔰 3. apt install – package install
+👉 Main command for installing anything
+Bash
+apt install package_name
+👉 Example:
+Bash
+apt install git
+👉 Use:
+Naya software install karna
+Dependencies auto install hoti hain
+Easy and fast
+👉 Real use:
+git → GitHub cloning
+python → scripting
+php → web dev
+🔰 4. apt remove – package delete
+👉 Package uninstall karta hai
+Bash
+apt remove package_name
+👉 Use:
+Space free karne ke liye
+Unused tools delete karne ke liye
+👉 Note:
+Config files delete nahi hoti
+🔰 5. apt purge – complete delete
+👉 Package + config dono delete karta hai
+Bash
+apt purge package_name
+👉 Use:
+Clean uninstall
+Buggy software remove
+🔰 6. apt autoremove – extra clean
+👉 Unused dependencies remove karta hai
+Bash
+apt autoremove
+👉 Use:
+Storage clean
+Old files delete
+🔰 7. apt clean – cache clean
+👉 Downloaded packages delete karta hai
+Bash
+apt clean
+👉 Use:
+Storage save
+Junk files remove
+🔰 8. apt search – package search
+👉 Package find karne ke liye
+Bash
+apt search keyword
+👉 Use:
+Exact naam nahi pata ho
+Similar packages dekhne ke liye
+🔰 9. apt show – package info
+👉 Package details batata hai
+Bash
+apt show package_name
+👉 Use:
+Version, size, dependency check
+Install se pehle info
+🔰 10. apt list --installed
+👉 Installed packages list
+Bash
+apt list --installed
+👉 Use:
+Check kya install hai
+Audit system
+🔰 11. apt install multiple
+Bash
+apt install git python nodejs
+👉 Use:
+Time save
+Bulk install
+🔰 12. apt reinstall
+Bash
+apt install --reinstall package_name
+👉 Use:
+Broken package fix
+Missing files repair
+🔰 13. apt install -f (fix)
+Bash
+apt install -f
+👉 Use:
+Broken dependencies fix
+Install error solve
+🔰 14. apt depends
+Bash
+apt depends package_name
+👉 Use:
+Dependency samajhna
+Advanced troubleshooting
+🔰 15. apt download
+Bash
+apt download package_name
+👉 Use:
+Offline install
+Backup
+🔰 16. apt-mark hold
+Bash
+apt-mark hold package_name
+👉 Use:
+Update rokna
+Stable version lock
+🔰 17. apt-mark unhold
+Bash
+apt-mark unhold package_name
+👉 Use:
+Update allow karna
+🔰 18. dpkg -i
+Bash
+dpkg -i file.deb
+👉 Use:
+External package install
+Manual install
+🔰 19. dpkg -L
+Bash
+dpkg -L package_name
+👉 Use:
+Files location check
+🔰 20. dpkg -S
+Bash
+dpkg -S file_name
+👉 Use:
+Kaunsa package file use kar raha
+🔰 21. dpkg --verify
+Bash
+dpkg --verify package_name
+👉 Use:
+File integrity check
+🔰 22. which command
+Bash
+which python
+👉 Use:
+Binary location check
+🔰 23. apt update + upgrade combo
+Bash
+apt update && apt upgrade -y
+👉 Use:
+Full update
+🔰 24. termux-change-repo
+Bash
+termux-change-repo
+👉 Use:
+Fast mirror select
+🔰 25. logs check
+Bash
+cat $PREFIX/var/log/apt/history.log
+👉 Use:
+Install history
+🔰 26. script automation
+Bash
+bash setup.sh
+👉 Use:
+Auto install
+Time save
+🔰 27. build from source
+👉 Use:
+Custom tools install
+GitHub projects run
+🔰 28. environment check
+Bash
+printenv
+👉 Use:
+System variables
+🔰 29. force remove
+Bash
+dpkg --remove --force-remove-reinstreq package
+👉 Use:
+Stuck package remove
+🔰 30. full cleanup combo
+Bash
+apt autoremove && apt clean
+👉 Use:
+Storage optimize
+🚀 FINAL SUMMARY
+👉 apt = main tool
+👉 dpkg = low level
+👉 update → install → clean = best flow
+🔥 BEST PRACTICE FLOW
+Bash
+apt update
+apt upgrade -y
+apt install package_name
+💣 REAL LIFE USE (TERMUX USER)
+👉 Python install → scripting
+👉 Git install → hacking tools clone
+👉 NodeJS → web apps
+👉 PHP → server
