@@ -17,6 +17,7 @@ import Privacy from "@/pages/privacy";
 import TextEditing from "@/pages/text-editing";
 import PackageInstall from "@/pages/package-install";
 import BasicAutomation from "@/pages/basic-automation";
+import TerminalGames from "@/pages/terminal-games";
 import Nethunter from "@/pages/nethunter";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
@@ -47,6 +48,7 @@ function Router() {
       <Route path="/text-editing" component={TextEditing} />
       <Route path="/package-install" component={PackageInstall} />
       <Route path="/basic-automation" component={BasicAutomation} />
+      <Route path="/terminal-games" component={TerminalGames} />
       <Route path="/termux-tools/:slug" component={TermuxToolDetail} />
       <Route path="/nethunter" component={Nethunter} />
       <Route path="/about" component={About} />
